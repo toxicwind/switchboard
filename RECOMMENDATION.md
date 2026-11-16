@@ -14,7 +14,7 @@ Identical protocol per candidate: stdio MCP → tools/list → agent-style
 
 | Candidate | Tools | Deploy latency | E2E | Verdict |
 |---|---|---|---|---|
-| **Switchboard** (ours, Bun) | 6 (4 infra) | **5.5s** | ✅ PASS | fastest; compose-native; estate skill index |
+| **Switchboard** (ours, Bun) | 6 (4 infra) | **5.5s** | ✅ PASS | fastest; compose-native; Pens skill index |
 | ckreiling/mcp-server-docker (Python) | 19 | **13.3s** | ✅ PASS | consistent arg naming; lean; established (746★) |
 | L337-org/docker-mcp (Python) | 165 (83 infra) | **20.9s** | ✅ PASS | richest surface; read-only/destructive flags; multi-daemon; inconsistent arg names (`container` vs `id_or_name`); 8★, 2 days old |
 
@@ -34,11 +34,11 @@ write MCPs), Komodo (no native MCP). See the research shortlist
 ## Recommendation
 
 **Don't install another dashboard. The 2026 agentic replacement is a
-composition, and the estate already owns every piece:**
+composition, and the Pens already owns every piece:**
 
 1. **Switchboard = the control plane + master skill router** (this repo).
    Fastest deploy path measured (5.5s), compose-native (matches how the
-   estate actually deploys), and the only surface that routes *capabilities*
+   Pens actually deploys), and the only surface that routes *capabilities*
    (skills) instead of just models. Keep it; don't replace it with a PaaS.
 2. **Borrow L337's safety patterns into Switchboard**: read-only/destructive
    tool flags, bounded output with `truncated`, multi-daemon support.
@@ -51,7 +51,7 @@ composition, and the estate already owns every piece:**
 5. **Dagger for programmable pipelines** (`dagger call` from agents).
 
 Dokploy/Coolify are honest answers to a different question ("hosted PaaS
-with an agent API"). This estate is building agent-native infrastructure —
+with an agent API"). This Pens is building agent-native infrastructure —
 Switchboard + Flicker + Dagger is that, with measured evidence.
 
 ## Remaining blocker (not this lane)

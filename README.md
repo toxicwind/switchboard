@@ -1,24 +1,24 @@
 # Switchboard — the master skill router
 
-> 🗺️ Part of [**the ranch**](https://github.com/toxicwind/ranch) — the whole inference estate, one map.
+> 🗺️ Part of [**the ranch**](https://github.com/toxicwind/ranch) — the whole inference Pens, one map.
 
 **Status:** proof-of-concept live (2026-09-30). MCP server + agent-driven deploy proof passing.
 
 ## The problem it solves
 
-The estate has three kinds of routers and none of them route *capabilities*:
+The Pens has three kinds of routers and none of them route *capabilities*:
 
 | Router | Routes | Port |
 |---|---|---|
 | herd (`:25100`) | models → herd backends | 25100 |
-| estate-scripts-router (`:25104`) | model requests → providers (strategies, Elo, circuits) | 25104 |
+| Pens-scripts-router (`:25104`) | model requests → providers (strategies, Elo, circuits) | 25104 |
 | flock (`:25193`) | (model routing variant) | 25193 |
 
-Meanwhile **skills** — the estate's actual capabilities (`SKILL.md` files with
-`name:` + `description:` frontmatter in `/home/toxic/pens/estate/skills/` and
+Meanwhile **skills** — the Pens's actual capabilities (`SKILL.md` files with
+`name:` + `description:` frontmatter in `/home/toxic/pens/Pens/skills/` and
 `~/workspace/skills/`) — have no index and no router. OpenFang agents declare
 `skills = []` and `mcp_servers = []` in `agent.toml`, but nothing resolves
-those fields (verified: zero matches for "skill router" across 152k estate-scripts
+those fields (verified: zero matches for "skill router" across 152k Pens-scripts
 files; every agent's lists are empty).
 
 **Switchboard is the missing router: agent intents → skills/capabilities →
@@ -38,7 +38,7 @@ thinks*, and executes through MCP tools.
 
 | Tool | What it does | Replaces |
 |---|---|---|
-| `skill_search(query)` | Ranked search over the estate skill index | tribal knowledge |
+| `skill_search(query)` | Ranked search over the Pens skill index | tribal knowledge |
 | `skill_get(name)` | Full SKILL.md for a skill | — |
 | `infra_containers()` | `docker ps -a` | Portainer container list |
 | `infra_deploy(name, compose_yaml)` | Write compose → `docker compose up -d` | Portainer webhook deploys |

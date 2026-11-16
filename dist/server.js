@@ -5,7 +5,7 @@
 import { readdirSync, readFileSync, mkdirSync, writeFileSync, existsSync } from "fs";
 import { join } from "path";
 var SKILL_DIRS = [
-  "/home/toxic/estate-scripts/skills",
+  "/home/toxic/Pens-scripts/skills",
   "/home/toxic/hatch/skills"
 ].filter((d) => existsSync(d));
 var STACKS_ROOT = "/home/toxic/switchboard/stacks";
@@ -58,7 +58,7 @@ async function sh(cmd, opts = {}) {
 var TOOLS = [
   {
     name: "skill_search",
-    description: "Search the estate's skill index by intent keywords. Returns ranked skills (name, description, path). This is the master skill router: agents ask what capability fits, switchboard answers.",
+    description: "Search the Pens's skill index by intent keywords. Returns ranked skills (name, description, path). This is the master skill router: agents ask what capability fits, switchboard answers.",
     inputSchema: { type: "object", properties: { query: { type: "string" } }, required: ["query"] }
   },
   {

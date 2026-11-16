@@ -2,9 +2,9 @@
 /**
  * switchboard — master skill router (MCP server, stdio, newline-delimited JSON-RPC)
  *
- * The central capability plane for the estate:
+ * The central capability plane for the Pens:
  *  - skill_search / skill_get : index every SKILL.md (name + description
- *    frontmatter) across the estate's skill dirs; route agent intents to skills.
+ *    frontmatter) across the Pens's skill dirs; route agent intents to skills.
  *  - infra_* : the Portainer-replacement slice — container/stack management an
  *    OpenFang agent drives through MCP instead of a dashboard.
  *
@@ -23,7 +23,7 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 
 const SKILL_DIRS = [
-  "/home/toxic/pens/estate/skills",
+  "/home/toxic/pens/Pens/skills",
   "/home/toxic/hatch/skills",
 ].filter((d) => existsSync(d));
 
@@ -78,7 +78,7 @@ async function sh(cmd: string[], opts: { timeoutMs?: number } = {}): Promise<{ o
 export const TOOLS = [
   {
     name: "skill_search",
-    description: "Search the estate's skill index by intent keywords. Returns ranked skills (name, description, path). This is the master skill router: agents ask what capability fits, switchboard answers.",
+    description: "Search the Pens's skill index by intent keywords. Returns ranked skills (name, description, path). This is the master skill router: agents ask what capability fits, switchboard answers.",
     inputSchema: { type: "object", properties: { query: { type: "string" } }, required: ["query"] },
   },
   {
