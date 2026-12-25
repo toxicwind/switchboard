@@ -1,0 +1,6 @@
+{"version":1,"ts":"2026-10-21T04:07:54.744Z","kind":"session.started","meta":{"mode":"managed","workspace":"/home/toxic/estate/ranch/switchboard"},"sessionId":"mvhld6rc-2799bd76c2"}
+{"version":1,"ts":"2026-10-21T04:07:55.874Z","kind":"tool.started","toolName":"delendai_overview","sessionId":"mvhld6rc-2799bd76c2"}
+{"version":1,"ts":"2026-10-21T04:07:55.879Z","kind":"tool.completed","toolName":"delendai_overview","elapsedMs":5.440610000000106,"error":false,"estimatedTokens4B":344,"sessionId":"mvhld6rc-2799bd76c2"}
+{"version":1,"ts":"2026-10-21T04:11:05.406Z","kind":"session.started","meta":{"mode":"managed","workspace":"/home/toxic/estate/ranch/switchboard"},"sessionId":"mvhlh9vi-fa6cd7eb2f"}
+{"version":1,"ts":"2026-10-21T04:11:06.545Z","kind":"tool.started","toolName":"delendai_overview","sessionId":"mvhlh9vi-fa6cd7eb2f"}
+{"version":1,"ts":"2026-10-21T04:11:06.550Z","kind":"tool.completed","toolName":"delendai_overview","elapsedMs":4.70885300000009,"error":false,"estimatedTokens4B":344,"sessionId":"mvhlh9vi-fa6cd7eb2f"}
